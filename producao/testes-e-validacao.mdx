@@ -1,0 +1,135 @@
+---
+title: "Testes e validação"
+icon: "check-circle"
+description: "Plano de testes, critérios de aceite e modelo de registro para verificação da plataforma cultural."
+keywords:
+  - "testes"
+  - "validação"
+  - "qualidade"
+  - "funcionamento"
+  - "acessibilidade"
+  - "desempenho"
+  - "revisão de conteúdo"
+---
+
+Os testes e a validação são as etapas finais antes da publicação da plataforma. Durante essas etapas, a equipe verifica se cada página funciona corretamente, se o conteúdo histórico está preciso, se o site é acessível e se o desempenho é adequado para diferentes condições de acesso. <Badge>Planejada</Badge>
+
+<Warning>
+  Nenhum teste foi realizado até 09/12/2026. O desenvolvimento e a prototipagem ainda não iniciaram. Os registros de teste serão preenchidos à medida que as etapas forem executadas.
+</Warning>
+
+## Tipos de teste planejados
+
+### Testes funcionais
+
+Testes que verificam se todos os botões, menus, formulários e funcionalidades do site respondem como esperado. Por exemplo, se um link para uma página sobre memória de Ariquemes leva realmente a essa página e não a uma página de erro.
+
+### Testes em navegadores e dispositivos
+
+Verificação do funcionamento do site em diferentes programas de navegação, como Chrome, Firefox e Safari, e em diferentes tipos de tela: computadores, tablets e celulares.
+
+### Testes de acessibilidade
+
+Aplicação das diretrizes WCAG 2.1 nível AA e eMAG para confirmar que o site pode ser usado por pessoas com deficiência visual, auditiva, motora ou cognitiva. Mais detalhes estão disponíveis na página [Acessibilidade digital](/producao/acessibilidade-digital).
+
+### Testes de desempenho
+
+Avaliação da velocidade de carregamento das páginas e do consumo de dados. Isso é especialmente importante para usuários com internet lenta ou pacotes de dados limitados.
+
+### Revisão de conteúdo histórico
+
+Verificação por parte da equipe de pesquisa e de possíveis consultores para confirmar que as informações sobre a história, a cultura e o patrimônio de Ariquemes publicadas no site estão corretas, citadas e sem erros graves.
+
+### Validação com o público
+
+Testes com um grupo de usuários representativos para identificar dificuldades reais de navegação, clareza do texto e interesse pelos conteúdos. Esse feedback orienta os ajustes finais.
+
+## Plano de testes
+
+A tabela abaixo resume o que será verificado, o critério de aceite e o momento previsto de execução:
+
+| ID | O que verificar | Critério de aceite | Situação | Resultado |
+| --- | --- | --- | --- | --- |
+| T-01 | Funcionamento de todos os links e menus | Nenhum link quebrado ou que leve a página de erro | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-02 | Formulários e interatividade | Campos de entrada funcionam, validam dados e exibem mensagens claras | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-03 | Navegação por teclado | Todo o conteúdo acessível sem uso do mouse | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-04 | Contraste e legibilidade | Textos e fundos atendem ao WCAG 2.1 nível AA | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-05 | Responsividade | Páginas se adaptam a celulares, tablets e computadores sem perda de conteúdo | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-06 | Velocidade de carregamento | Páginas carregam em tempo razoável em conexões de 3G ou lentas | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-07 | Acessibilidade geral (Lighthouse/WAVE) | Sem erros críticos detectados pelas ferramentas gratuitas | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-08 | Precisão do conteúdo histórico | Fatos, datas, nomes e fontes conferidos pela equipe de pesquisa | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-09 | Citações e direitos autorais | Todas as fontes creditadas e autorizações documentadas | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+| T-10 | Teste com público externo | Pelo menos um grupo de usuários reais navega e fornece feedback | <Badge>Planejada</Badge> | _A registrar quando ocorrer_ |
+
+<Info>
+  Teste funcional é o tipo de teste que verifica se uma funcionalidade do sistema opera da maneira esperada, sem avaliar detalhes técnicos internos. Teste de validação, por sua vez, confirma se o produto atende aos requisitos definidos e às expectativas do público.
+</Info>
+
+## Modelo de registro de teste
+
+Abaixo está o modelo que será usado para documentar cada teste executado:
+
+```text
+Identificador: T-XX
+Tipo: (funcional, acessibilidade, desempenho, conteúdo, validação com público)
+Data: DD/MM/AAAA
+Responsável: Nome da pessoa ou equipe
+Descrição: O que foi testado
+Passos executados:
+  1. Ação realizada
+  2. Ação realizada
+  3. Ação realizada
+Resultado esperado: O que deveria acontecer
+Resultado obtido: O que de fato aconteceu
+Situação: (Aprovado / Reprovado / Requer ajuste)
+Ajustes necessários: (se houver)
+Evidência: Link para captura de tela, vídeo ou relatório (se aplicável)
+```
+
+## Etapas previstas do ciclo de testes
+
+<Steps>
+  <Step title="Testes da equipe">
+    A equipe de desenvolvimento realiza testes iniciais em ambiente de preparação, antes da publicação.
+  </Step>
+  <Step title="Testes de acessibilidade">
+    Uso das ferramentas Lighthouse e WAVE para verificação automática e manual dos critérios de acessibilidade.
+  </Step>
+  <Step title="Revisão de conteúdo">
+    A equipe de pesquisa histórica confere textos, citações, nomes, datas e descrições antes da versão pública.
+  </Step>
+  <Step title="Teste com usuários">
+    Grupo de pessoas externas à equipe navega pelo site e registra dificuldades, sugestões e impressões.
+  </Step>
+  <Step title="Ajustes e nova rodada">
+    Correções aplicadas com base nos resultados, seguidas de nova verificação até que os critérios de aceite sejam atendidos.
+  </Step>
+  <Step title="Aprovação para publicação">
+    Registro formal de que a plataforma passou nos testes definidos e está liberada para ir ao ar.
+  </Step>
+</Steps>
+
+## Ferramentas de teste planejadas
+
+| Ferramenta | Função | Uso |
+| --- | --- | --- |
+| Lighthouse | Avalia desempenho, acessibilidade, práticas recomendadas e SEO | <Badge>Planejada</Badge> |
+| WAVE | Verifica acessibilidade visualmente, destacando problemas na página | <Badge>Planejada</Badge> |
+| axe DevTools | Teste automático de acessibilidade com detalhamento de erros | <Badge>Planejada</Badge> |
+| Testes manuais | Verificação humana de fluxos de navegação e qualidade do conteúdo | <Badge>Planejada</Badge> |
+
+<Tip>
+  As ferramentas automáticas ajudam a encontrar problemas, mas não substituem a revisão humana. A validação com usuários reais é essencial para capturar dificuldades que máquinas não detectam.
+</Tip>
+
+## Registro de testes executados
+
+```text
+Registro de testes: _Vazio_
+Nenhum teste foi realizado até 09/12/2026.
+O preenchimento desta seção será atualizado conforme a execução avance.
+```
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>

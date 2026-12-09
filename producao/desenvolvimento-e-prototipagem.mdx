@@ -1,0 +1,125 @@
+---
+title: "Desenvolvimento e prototipagem"
+sidebarTitle: "Desenvolvimento"
+icon: "code-2"
+description: "Etapas de criação do protótipo, desenvolvimento das páginas e fluxo de trabalho do projeto."
+keywords:
+  - "protótipo"
+  - "desenvolvimento"
+  - "wireframe"
+  - "Next.js"
+  - "React"
+  - "GitHub"
+  - "Supabase"
+---
+
+O desenvolvimento e a prototipagem são as fases em que as ideias do projeto se transformam em páginas e funcionalidades reais, acessíveis pela internet. <Badge>Planejada</Badge>
+
+## O que é um protótipo
+
+Um protótipo é uma versão inicial, ainda não finalizada, de um site ou aplicativo. Funciona como um rascunho navegável, permitindo que a equipe e os avaliadores visualizem como a plataforma será organizada antes que o desenvolvimento completo comece. Imagine o protótipo como a maquete de uma construção: ele mostra o formato, os cômodos e os caminhos, mas ainda não é o edifício pronto.
+
+O protótipo ajuda a:
+
+- organizar a disposição de menus, textos, imagens e botões;
+- testar a navegação de forma rápida e barata;
+- identificar problemas de usabilidade antes da programação final;
+- alinhar expectativas entre a equipe e os avaliadores.
+
+<Info>
+  Protótipo e produto final são coisas distintas. O protótipo serve como referência e validação, enquanto o desenvolvimento propriamente dito produz o código que será publicado na internet.
+</Info>
+
+## Etapas previstas
+
+<Steps>
+  <Step title="Wireframes">
+    Esboços simples de cada tela da plataforma, desenhados sem cores e sem detalhes visuais finais, focando apenas na organização do conteúdo. <Badge>Planejada</Badge>
+  </Step>
+  <Step title="Protótipo navegável">
+    Versão interativa do protótipo, com fluxo de telas clicáveis, permitindo simular a navegação do usuário. <Badge>Planejada</Badge>
+  </Step>
+  <Step title="Desenvolvimento das páginas">
+    Programação das telas e funcionalidades do site usando Next.js, React e TypeScript, com estilo definido pelo Tailwind CSS. <Badge>Planejada</Badge>
+  </Step>
+  <Step title="Integração com o banco de dados">
+    Conexão do site com o Supabase para armazenar e consultar dados de maneira segura. <Badge>Planejada</Badge>
+  </Step>
+  <Step title="Revisão e ajustes">
+    Verificação de funcionamento, correções de erros e melhorias de usabilidade antes da publicação. <Badge>Planejada</Badge>
+  </Step>
+</Steps>
+
+## Ambiente de desenvolvimento
+
+O desenvolvimento será realizado em ambiente gratuito e profissional:
+
+| Ferramenta | Finalidade | Situação |
+| --- | --- | --- |
+| Visual Studio Code | Editor de código para escrever os arquivos do site | <Badge>Planejada</Badge> |
+| GitHub | Repositório de código para guardar versões, facilitar backup e permitir colaboração | <Badge color="yellow">Em andamento</Badge> (repositório criado em 30/11/2026) |
+| Supabase | Banco de dados e autenticação em plano gratuito | <Badge>Planejada</Badge> |
+| Serviço de hospedagem com plano gratuito, a definir | Publicação do site na internet | <Badge>Planejada</Badge> |
+
+O Visual Studio Code é um programa gratuito usado para escrever e organizar código. Ele oferece recursos que facilitam a leitura e a detecção de erros.
+
+O GitHub é um serviço online que funciona como uma biblioteca de versões do projeto. A cada alteração no código, é possível salvar uma nova versão, consultar alterações anteriores e, se necessário, restaurar uma versão anterior. Isso é importante para evitar perda de trabalho e manter a organização.
+
+## Fluxo de trabalho de versões
+
+O projeto adotará uma prática simples de controle de versões no GitHub:
+
+1. Cada conjunto de alterações é salvo como um ponto no histórico, com data, descrição do que foi feito e autor da modificação.
+2. Alterações maiores, como novas funcionalidades importantes, serão organizadas em ramificações separadas e, depois de revisadas, incorporadas ao projeto principal.
+3. O histórico do código ficará no repositório `ariquemes-digital/plataforma-cultural`, e o histórico desta documentação, no repositório `ariquemes-digital/documentacao-ariquemes-digital`, permitindo auditoria e transparência.
+
+<Tip>
+  Esse fluxo é comum em projetos digitais e permite que qualquer membro da equipe entenda o que foi alterado e por quê, a qualquer momento.
+</Tip>
+
+## Boas práticas previstas
+
+- Escrever código de forma organizada, com nomes claros para pastas e arquivos.
+- Separar a interface visual da lógica de funcionamento, facilitando manutenções futuras.
+- Revisar o código antes de incorporar ao projeto principal, mesmo que a equipe seja pequena.
+- Documentar funcionalidades no próprio portal de documentação para que avaliadores possam acompanhar o que está sendo feito.
+- Preservar dados sensíveis em variáveis de ambiente (espaços protegidos de configuração, sem exposição no código), independentemente da visibilidade do repositório.
+
+## Links e repositórios
+
+| Item | Endereço | Situação |
+| --- | --- | --- |
+| Repositório do portal de documentação (Mintlify) | `ariquemes-digital/documentacao-ariquemes-digital` | <Badge color="yellow">Em andamento</Badge> |
+| Repositório do código da plataforma cultural | `ariquemes-digital/plataforma-cultural` (declarado privado no próprio README; acesso mediante solicitação ao proponente) | <Badge color="yellow">Em andamento</Badge> (criado em 30/11/2026; ainda sem código da aplicação) |
+| Link do protótipo navegável | _A registrar quando disponível_ | <Badge>Planejada</Badge> |
+| Link do site publicado | _A registrar quando disponível_ | <Badge>Planejada</Badge> |
+
+<Warning>
+  Nenhum protótipo navegável, site em desenvolvimento ou teste funcional foi publicado até 09/12/2026.
+</Warning>
+
+## Registro de versões principais do código
+
+```text
+Versão     Data          Descrição
+-------    ----------    --------------------------------------------
+0.0.1      _A definir_   Estrutura inicial do projeto Next.js
+0.0.2      _A definir_   Implementação das páginas estáticas
+0.0.3      _A definir_   Integração com Supabase
+0.1.0      _A definir_   Primeira versão funcional para testes
+```
+
+## Atividade em andamento
+
+Até 09/12/2026, há duas atividades com início registrado e evidência verificável:
+
+| Atividade | Data real | Evidência | Situação |
+| --- | --- | --- | --- |
+| Criação do repositório de código `plataforma-cultural` | 30/11/2026 | Primeiro registro (commit `550ab28`), contendo apenas `README.md` e `.gitignore` | <Badge color="yellow">Em andamento</Badge> |
+| Estruturação do portal de documentação | 09/12/2026 | Arquivos deste portal no repositório de documentação | <Badge color="yellow">Em andamento</Badge> (aguardando revisão) |
+
+Nenhuma linha de código da aplicação, protótipo ou tela foi produzida até esta data.
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>

@@ -1,37 +1,56 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Instruções do projeto de documentação
 
-# Documentation project instructions
+## Sobre o projeto
 
-## About this project
+- Portal Mintlify do projeto Ariquemes Digital: Plataforma Cultural Interativa (Edital nº 10/2025/SEJUCEL-SIEC, Rondônia Arte Viva).
+- Páginas em MDX com frontmatter YAML; configuração em `docs.json`.
+- Este repositório (`ariquemes-digital/documentacao-ariquemes-digital`) contém somente a documentação.
+- O código-fonte da plataforma fica no repositório separado `ariquemes-digital/plataforma-cultural`.
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+## Regra principal para IAs de desenvolvimento
 
-## Terminology
+Sempre que uma funcionalidade da plataforma for implementada, modificada ou testada, atualize a documentação correspondente neste repositório no mesmo ciclo de trabalho:
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+| Evento no código | Páginas a atualizar |
+| --- | --- |
+| Funcionalidade implementada ou modificada | `producao/desenvolvimento-e-prototipagem.mdx`, `tecnica/requisitos.mdx` (situação do RF/RNF), `acompanhamento/historico-e-versoes.mdx` |
+| Mudança de tecnologia, serviço ou estrutura | `tecnica/arquitetura-tecnologica.mdx` |
+| Mudança de menus ou seções do site | `tecnica/estrutura-de-navegacao.mdx` |
+| Mudança de cores, fontes ou logotipo | `tecnica/identidade-visual.mdx` |
+| Recurso de acessibilidade implementado | `producao/acessibilidade-digital.mdx` |
+| Teste executado | `producao/testes-e-validacao.mdx` (plano de testes e registro de testes executados) |
+| Conteúdo de pesquisa ou roteiro produzido | `producao/pesquisa-historica-e-roteiros.mdx` |
+| Qualquer atividade com evidência | `acompanhamento/evidencias-de-execucao.mdx` (novo ID EVxx), `acompanhamento/acompanhamento-das-etapas.mdx`, `acompanhamento/cronograma.mdx` |
 
-## Style preferences
+Em cada atualização:
 
-{/* Add any project-specific style rules below */}
+- Use a data real do evento (data do commit, do PR ou do teste), no formato DD/MM/AAAA.
+- Cite a evidência verificável: hash curto do commit, número do PR ou nome do arquivo.
+- Atualize a nota "Última atualização desta página" com a data real da edição.
+- Registre a mudança de situação também em `acompanhamento/acompanhamento-das-etapas.mdx`.
 
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+## Estilo
 
-## Content boundaries
+- Português brasileiro, linguagem profissional e acessível a avaliadores sem conhecimento de programação.
+- Títulos em caixa de frase. Sem emojis, sem travessões como pontuação, sem linguagem de marketing.
+- Cada página termina com a nota "Última atualização desta página: DD/MM/AAAA" com a data real.
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+## Limites de conteúdo
+
+- Não inventar atividades concluídas, datas, testes, resultados, percentuais, entregas, fotografias, monumentos ou fatos históricos.
+- Situações: `<Badge color="gray">Planejada</Badge>`, `<Badge color="yellow">Em andamento</Badge>`, `<Badge color="green">Concluída</Badge>`, sempre com base em evidências.
+- Separar sempre o que é planejado do que foi executado com evidência.
+- Não publicar dados bancários, CPF, contratos privados ou credenciais.
+- Não alterar a visibilidade de nenhum repositório e não afirmar que um repositório é público ou privado sem confirmação do proponente.
+- O logotipo atual do portal é provisório e deve continuar identificado como tal até a definição da identidade final.
+
+## Plano gratuito e custo zero
+
+- Usar apenas recursos compatíveis com o plano gratuito do Mintlify (sem CSS/JS customizado, assistente de IA, autenticação ou exportação de PDF do Mintlify).
+- Não propor nem configurar serviços pagos.
+
+## Compatibilidade com PDF
+
+- Não esconder conteúdo em `<Accordion>`, `<AccordionGroup>`, `<Tabs>` ou componentes recolhíveis; usar seções e tabelas.
+- Todo diagrama `mermaid` deve ter, logo abaixo, uma versão em texto ou tabela.
+- Ao criar uma página, incluí-la em `docs.json` e na ordem de consolidação descrita em `acompanhamento/como-atualizar.mdx`.

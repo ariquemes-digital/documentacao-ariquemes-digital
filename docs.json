@@ -1,73 +1,74 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "maple",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Ariquemes Digital",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#1F4D3A",
+    "light": "#C9A54A",
+    "dark": "#163828"
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "pages": [
+    "groups": [
       {
-        "group": "Getting Started",
+        "group": "Projeto",
         "pages": [
           "index",
-          "quickstart"
+          "projeto/objetivos-e-justificativa",
+          "projeto/escopo-e-metas",
+          "projeto/planejamento-e-metodologia"
+        ]
+      },
+      {
+        "group": "Especificação técnica",
+        "pages": [
+          "tecnica/requisitos",
+          "tecnica/arquitetura-tecnologica",
+          "tecnica/estrutura-de-navegacao",
+          "tecnica/identidade-visual"
+        ]
+      },
+      {
+        "group": "Produção",
+        "pages": [
+          "producao/desenvolvimento-e-prototipagem",
+          "producao/pesquisa-historica-e-roteiros",
+          "producao/acessibilidade-digital",
+          "producao/testes-e-validacao"
+        ]
+      },
+      {
+        "group": "Acompanhamento",
+        "pages": [
+          "acompanhamento/cronograma",
+          "acompanhamento/acompanhamento-das-etapas",
+          "acompanhamento/historico-e-versoes",
+          "acompanhamento/evidencias-de-execucao",
+          "acompanhamento/entregas-e-relatorio-final",
+          "acompanhamento/como-atualizar"
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
     "dark": "/logo/dark.svg"
   },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
+    "links": []
   },
   "contextual": {
     "options": [
       "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "view"
     ]
   },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+  "description": "Portal de documentação institucional e técnica do projeto Ariquemes Digital: Plataforma Cultural Interativa.",
+  "background": {
+    "color": {
+      "light": "#FAF8F3",
+      "dark": "#0F1A15"
     }
   }
 }

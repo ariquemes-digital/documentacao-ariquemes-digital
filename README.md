@@ -1,55 +1,31 @@
-# Mintlify Starter Kit
+# Ariquemes Digital: Plataforma Cultural Interativa
 
-Use the starter kit to get your docs deployed and ready to customize.
+Repositório do portal de documentação institucional e técnica do projeto **Ariquemes Digital: Plataforma Cultural Interativa**, contemplado no Edital nº 10/2025/SEJUCEL-SIEC (Rondônia Arte Viva), Ariquemes, Rondônia.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+- Proponente: Ronne Maicon Amaro dos Reis
+- Início de referência da execução: 26/11/2026
+- Portal: [https://ariquemes-digital.mintlify.app](https://ariquemes-digital.mintlify.app)
+- Código-fonte da plataforma: repositório separado `ariquemes-digital/plataforma-cultural`
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Estrutura
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## AI-assisted writing
-
-Set up your AI coding tool to work with Mintlify:
-
-```bash
-npx skills add https://mintlify.com/docs
+```text
+docs.json                 Configuração e navegação do portal
+index.mdx                 Apresentação institucional
+projeto/                  Objetivos, escopo, metas, planejamento
+tecnica/                  Requisitos, arquitetura, navegação, identidade visual
+producao/                 Desenvolvimento, pesquisa e roteiros, acessibilidade, testes
+acompanhamento/           Cronograma, acompanhamento das etapas, versões, evidências, entregas, guia de atualização
+logo/ e favicon.svg       Logotipo provisório do portal
+AGENTS.md                 Regras para ferramentas de IA que atualizam a documentação
 ```
 
-This command installs Mintlify's documentation skill for your configured AI tools like Claude Code, Cursor, Windsurf, and others. The skill includes component reference, writing standards, and workflow guidance.
+## Regras de manutenção
 
-See the guides for [Claude Code](https://www.mintlify.com/docs/guides/claude-code), [Codex](https://www.mintlify.com/docs/guides/codex), [Cursor](https://www.mintlify.com/docs/guides/cursor), and [Devin Desktop](https://www.mintlify.com/docs/guides/devin-desktop) for tool-specific setup.
+- Custo operacional zero e compatibilidade com o plano gratuito do Mintlify.
+- Classificar atividades como Planejada, Em andamento ou Concluída somente conforme evidências.
+- Registrar as datas reais das atualizações.
+- Atualizar a documentação sempre que uma funcionalidade for implementada, modificada ou testada no repositório da plataforma.
+- Nunca publicar dados bancários, CPF, contratos privados ou credenciais.
 
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
-```
-
-Run the following command at the root of your documentation, where your `docs.json` is located:
-
-```
-mint dev
-```
-
-View your local preview at `http://localhost:3000`.
-
-## Publishing changes
-
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
-
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+Guia completo: `acompanhamento/como-atualizar.mdx`.

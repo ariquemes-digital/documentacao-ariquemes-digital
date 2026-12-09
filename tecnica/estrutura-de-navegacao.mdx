@@ -1,0 +1,130 @@
+---
+title: "Estrutura de navegação"
+sidebarTitle: "Navegação"
+description: "Mapa proposto da plataforma Ariquemes Digital e apresentação da estrutura deste portal de documentação."
+keywords:
+  - "navegação"
+  - "mapa do site"
+  - "usabilidade"
+  - "menu"
+  - "estrutura"
+icon: "target"
+---
+
+A estrutura de navegação é a forma como as informações da plataforma serão organizadas e apresentadas ao visitante. Uma navegação clara facilita o acesso aos conteúdos históricos, culturais e audiovisuais, mesmo para pessoas sem familiaridade com sites ou com limitações de acesso.
+
+## Mapa do site proposto da plataforma
+
+A estrutura a seguir é uma proposta preliminar sujeita a validação durante a fase de prototipagem. A ordem das seções e a profundidade dos níveis podem ser ajustadas conforme os resultados da pesquisa histórica e as preferências identificadas em testes de usabilidade.
+
+### Hierarquia das páginas
+
+- **Início**
+  - Apresentação do projeto
+  - Destaques culturais
+  - Acesso rápido às seções principais
+- **Sobre o projeto**
+  - Informações do proponente
+  - Referência ao edital Rondônia Arte Viva nº 10/2025/SEJUCEL-SIEC
+  - Finalidade e objetivos culturais
+- **História e memória**
+  - Acervo de conteúdos históricos e culturais
+  - Textos e materiais de pesquisa
+  - _A definir a partir da pesquisa histórica_
+- **Cultura e patrimônio**
+  - Registros de patrimônio material e imaterial
+  - _A definir a partir da pesquisa histórica_
+- **Roteiros audiovisuais**
+  - Roteiro 1: _A definir a partir da pesquisa histórica_
+  - Roteiro 2: _A definir a partir da pesquisa histórica_
+  - Roteiro 3: _A definir a partir da pesquisa histórica_
+  - Roteiro 4: _A definir a partir da pesquisa histórica_
+  - Roteiro 5: _A definir a partir da pesquisa histórica_
+  - Roteiro 6: _A definir a partir da pesquisa histórica_
+  - Roteiro 7: _A definir a partir da pesquisa histórica_
+  - Roteiro 8: _A definir a partir da pesquisa histórica_
+- **Linha do tempo ou Mapa interativo**
+  - Proposta de recurso visual para explorar conteúdos por período ou localização
+  - _A definir conforme viabilidade técnica e pesquisa histórica_
+- **Acessibilidade**
+  - Informações sobre recursos de acessibilidade da plataforma
+  - Orientações para uso do conteúdo com recursos assistivos
+- **Contato**
+  - Canal institucional para dúvidas e sugestões
+  - _A definir o meio de contato disponível_
+
+<Info>
+  O conteúdo das seções "História e memória", "Cultura e patrimônio" e os temas dos oito roteiros serão definidos exclusivamente a partir da pesquisa histórica que será conduzida durante a execução do projeto. Nenhuma informação será inventada ou antecipada.
+</Info>
+
+## Diagrama de fluxo de navegação
+
+O diagrama abaixo representa como o visitante poderá transitar entre as principais seções da plataforma.
+
+```mermaid
+flowchart LR
+    inicio["Início"]
+    sobre["Sobre o projeto"]
+    historia["História e memória"]
+    cultura["Cultura e patrimônio"]
+    roteiros["Roteiros audiovisuais"]
+    linha["Linha do tempo / Mapa"]
+    acess["Acessibilidade"]
+    contato["Contato"]
+
+    inicio --> sobre
+    inicio --> historia
+    inicio --> cultura
+    inicio --> roteiros
+    inicio --> linha
+    inicio --> acess
+    inicio --> contato
+    historia --> roteiros
+    cultura --> roteiros
+    linha --> historia
+    linha --> cultura
+```
+
+Versão em texto do diagrama, para leitura em PDF, impressão ou leitores de tela:
+
+| Seção de origem | Seções de destino |
+| --- | --- |
+| Início | Sobre o projeto, História e memória, Cultura e patrimônio, Roteiros audiovisuais, Linha do tempo / Mapa, Acessibilidade, Contato |
+| História e memória | Roteiros audiovisuais |
+| Cultura e patrimônio | Roteiros audiovisuais |
+| Linha do tempo / Mapa | História e memória, Cultura e patrimônio |
+
+O visitante tem acesso direto a todas as seções principais a partir da página inicial. Além disso, existem conexões entre seções relacionadas, como de história para roteiros e da linha do tempo para história e cultura.
+
+## Princípios de usabilidade
+
+A navegação será construída seguindo princípios que garantam acessibilidade e facilidade de uso:
+
+<Steps>
+  <Step title="Clareza nos rótulos">
+    Os nomes dos menus serão descritivos e em português brasileiro, evitando siglas ou termos técnicos.
+  </Step>
+  <Step title="Consistência visual">
+    A posição do menu, as cores e os padrões de botões serão os mesmos em todas as páginas, reduzindo a necessidade de reaprendizado.
+  </Step>
+  <Step title="Caminho de retorno">
+    Sempre que possível, o visitante terá visibilidade de onde está e como voltar à página anterior.
+  </Step>
+  <Step title="Acesso por teclado">
+    Todos os recursos de navegação poderão ser usados sem mouse, apenas com o teclado, atendendo a diretrizes de acessibilidade.
+  </Step>
+</Steps>
+
+## Estrutura deste portal de documentação
+
+Este portal de documentação, hospedado no Mintlify, segue uma organização própria e separada da plataforma cultural. Ele foi estruturado em 09/12/2026 para registrar o andamento técnico e administrativo do projeto. Seus grupos de páginas são:
+
+- [Apresentação institucional](/)
+- [Projeto](/projeto/objetivos-e-justificativa): objetivos, escopo, planejamento e metodologia
+- [Técnica](/tecnica/requisitos): requisitos, arquitetura, navegação e identidade visual
+- [Produção](/producao/pesquisa-historica-e-roteiros): desenvolvimento, pesquisa, acessibilidade e testes
+- [Acompanhamento](/acompanhamento/cronograma): cronograma, histórico, evidências, entregas e orientações de atualização
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>

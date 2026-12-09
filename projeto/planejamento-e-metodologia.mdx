@@ -1,0 +1,98 @@
+---
+title: "Planejamento e metodologia"
+sidebarTitle: "Planejamento"
+description: "Fases de trabalho, metodologia iterativa, gestão de evidências, riscos e uso de GitHub no projeto Ariquemes Digital."
+keywords:
+  - "planejamento"
+  - "metodologia"
+  - "fases"
+  - "iterativo"
+  - "riscos"
+  - "GitHub"
+  - "evidências"
+  - "Ariquemes Digital"
+icon: "map"
+---
+
+Esta página descreve como o projeto Ariquemes Digital será conduzido, desde a fase inicial de pesquisa até a entrega final. O objetivo é tornar transparente a forma de trabalho para avaliadores e público interessado, explicando os termos técnicos de maneira simples.
+
+## O que é metodologia iterativa
+
+O projeto adota uma abordagem iterativa, ou seja, o trabalho é dividido em ciclos curtos nos quais se planeja, executa, revisa e ajusta. Cada ciclo gera uma versão melhorada do que foi feito antes. Isso contrasta com o modelo tradicional, em que tudo é planejado de uma só vez e só se revisa no final. A vantagem é a flexibilidade: se algo precisar mudar durante a execução, mudanças são incorporadas no ciclo seguinte sem comprometer o conjunto.
+
+## Fases de trabalho
+
+<Steps>
+  <Step title="Pesquisa e levantamento">
+    Coleta de documentos, registros e referências sobre a história, a cultura e o patrimônio de Ariquemes. Esta fase alimenta todas as demais, pois define os temas e conteúdos a serem trabalhados.
+  </Step>
+  <Step title="Planejamento">
+    Definição detalhada do plano de trabalho, cronograma e divisão de etapas. Os temas dos roteiros e os requisitos da plataforma são preliminarmente mapeados com base nos achados da pesquisa.
+  </Step>
+  <Step title="Design e identidade visual">
+    Criação da identidade visual institucional da plataforma, contemplando cores, tipografia, componentes de interface e diretrizes de uso. A paleta já foi preliminarmente definida com tons de verde-floresta, dourado discreto e neutros.
+  </Step>
+  <Step title="Desenvolvimento e prototipagem">
+    Construção de versões experimentais da plataforma, chamadas protótipos. Cada protótipo é testado internamente, corrigido e evoluído até chegar à versão final. As tecnologias previstas são Next.js, React, TypeScript, Tailwind CSS e Supabase.
+  </Step>
+  <Step title="Elaboração dos roteiros">
+    Escrita dos oito roteiros audiovisuais, um a um, com base nos achados da pesquisa histórica. Cada roteiro segue a estrutura padrão definida no escopo: sinopse, público, duração a definir, fontes e acessibilidade.
+  </Step>
+  <Step title="Acessibilidade digital">
+    Revisão sistemática da plataforma e dos roteiros para garantir que pessoas com deficiência visual, auditiva ou motora possam acessar o conteúdo. Isso inclui contraste de cores, compatibilidade com leitores de tela, legendas e audiodescrição.
+  </Step>
+  <Step title="Testes e validação">
+    Verificação do funcionamento da plataforma em diferentes navegadores e dispositivos. Identificação e correção de falhas antes da publicação definitiva.
+  </Step>
+  <Step title="Publicação">
+    Disponibilização da plataforma em ambiente público, com acesso gratuito. Os roteiros são publicados como documentos acessíveis na plataforma.
+  </Step>
+  <Step title="Relatório final">
+    Documentação sintética do que foi realizado, dificuldades encontradas, ajustes feitos e recomendações para continuidade. Este relatório é um dos entregáveis previstos pelo edital.
+  </Step>
+</Steps>
+
+As datas de início de cada fase, exceto a estruturação do portal (09/12/2026), são _A definir conforme plano de trabalho aprovado_. O início de referência geral da execução é 26/11/2026.
+
+## Gestão de evidências
+
+Durante a execução, cada atividade relevante será registrada no portal de documentação neste Mintlify e versionada no GitHub. Versionar significa guardar cópias organizadas do trabalho ao longo do tempo, como se fossem capítulos de um livro: é possível voltar a qualquer versão anterior e entender o que mudou e por quê.
+
+As evidências servem para:
+
+- demonstrar o avanço do projeto;
+- facilitar revisões por avaliadores;
+- preservar o histórico de decisões;
+- permitir que outras pessoas possam continuar o trabalho no futuro.
+
+## Gestão de riscos
+
+A tabela a seguir lista riscos conhecidos antes do início da execução, seus possíveis impactos e as medidas preventivas planejadas. Nenhum desses riscos ocorreu até a data de referência (09/12/2026).
+
+| Risco | Impacto | Medida preventiva |
+| --- | --- | --- |
+| Mudança nos limites de planos gratuitos de serviços usados | Alto | Monitorar comunicados dos fornecedores e manter plano de migração para alternativas gratuitas equivalentes |
+| Dificuldade de acesso a fontes históricas em arquivos locais | Médio | Ampliar busca para acervos digitais, bibliotecas e contato prévio com instituições que possam ceder acesso |
+| Atraso em etapas por dependência entre pesquisa e roteiros | Médio | Começar o levantamento documental o mais cedo possível e manter buffer de tempo entre fases dependentes |
+| Incompatibilidade de acessibilidade em alguns navegadores ou dispositivos | Médio | Testar em múltiplos navegadores e priorizar padrões web amplamente suportados |
+| Interrupção na execução por fatores externos | Alto | Documentar continuamente o progresso para que retomada seja viável com menor perda de contexto |
+| Vazamento ou uso indevido de dados, caso haja cadastro de usuários | Alto | Não coletar dados sensíveis sem necessidade e aplicar práticas mínimas de segurança recomendadas pelos fornecedores |
+
+## Uso do GitHub para controle de versões
+
+O GitHub é um serviço gratuito que funciona como um repositório de código e documentos. Neste projeto, ele é usado para:
+
+- guardar o código-fonte da plataforma;
+- armazenar o conteúdo do portal de documentação (arquivos MDX);
+- registrar versões e alterações ao longo do tempo;
+- possibilitar rastreabilidade, ou seja, saber quem alterou o quê e quando.
+
+O repositório está localizado em "ariquemes-digital/documentacao-ariquemes-digital". Cada vez que uma página é atualizada neste portal, a mudança pode ser registrada no GitHub com uma descrição do que foi alterado, formando um histórico auditável.
+
+<Tip>
+  O termo <em>repositório</em> pode ser compreendido como uma pasta digital organizada que guarda todos os arquivos de um projeto, com registro automático de cada modificação.
+</Tip>
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>

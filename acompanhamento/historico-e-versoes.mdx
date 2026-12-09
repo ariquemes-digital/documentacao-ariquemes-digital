@@ -1,0 +1,55 @@
+---
+title: "Histórico de desenvolvimento e versões"
+sidebarTitle: "Histórico e versões"
+description: "Registro de versões da documentação e da plataforma Ariquemes Digital, com orientação sobre versionamento."
+keywords:
+  - "versões"
+  - "histórico"
+  - "changelog"
+  - "GitHub"
+  - "documentação"
+icon: "git-branch"
+---
+
+Manter um histórico de versões é uma prática que permite rastrear o que foi alterado, quando e por qual motivo. Isso facilita a prestação de contas, a revisão de avaliadores e a comunicação entre a equipe de execução. Esta página explica o sistema de versionamento adotado e apresenta os registros já existentes.
+
+## Como funciona o versionamento adotado
+
+O projeto utiliza um esquema simples de três números, conhecido como versionamento semântico resumido:
+
+- **Primeiro número (maior):** alterado quando há mudanças estruturais significativas (exemplo: nova arquitetura, reformulação completa do portal).
+- **Segundo número (menor):** alterado quando há adição de funcionalidades ou seções (exemplo: nova página de roteiros audiovisuais).
+- **Terceiro número (correção):** alterado quando há ajustes, correções de textos ou atualizações de datas.
+
+Exemplo: `0.1.0`. O zero inicial indica que o projeto ainda está em fase inicial de construção. À medida que entregas forem concluídas, o número principal (antes do primeiro ponto) pode ser elevado.
+
+### O papel do GitHub
+
+O GitHub é um serviço de armazenamento de código que funciona como um arquivo de histórico digital. Cada alteração salva (chamada de _commit_) recebe uma identificação única, a data e uma descrição do que foi modificado. Isso permite consultar qualquer versão anterior dos arquivos, semelhante a um registro fotográfico do desenvolvimento. O conteúdo deste portal reside no repositório `ariquemes-digital/documentacao-ariquemes-digital`. O código da plataforma reside no repositório separado `ariquemes-digital/plataforma-cultural`.
+
+## Versões da documentação do portal
+
+| Versão | Data | Alterações | Situação |
+| --- | --- | --- | --- |
+| 0.2.0 | 09/12/2026 | Revisão pré-publicação: nova página [Acompanhamento das etapas](/acompanhamento/acompanhamento-das-etapas); registro do repositório `plataforma-cultural` (evidência EV02); conversão de conteúdos recolhíveis em seções lineares e inclusão de versões em texto dos diagramas, para consolidação em PDF; logotipo identificado como provisório; instruções para manutenção por IA no arquivo `AGENTS.md`; correções de links e pontuação | <Badge color="yellow">Em andamento</Badge> (aguardando aprovação para publicação) |
+| 0.1.0 | 09/12/2026 | Estruturação inicial do portal no Mintlify, substituindo o conteúdo demonstrativo; navegação em quatro áreas (Projeto, Especificação técnica, Produção e Acompanhamento); criação das páginas institucionais e técnicas; aplicação das cores verde-floresta e dourado discreto | <Badge color="yellow">Em andamento</Badge> (aguardando revisão) |
+
+### Saiba mais sobre a versão 0.1.0
+
+Esta versão representa o primeiro estado consolidado do portal de documentação após a estruturação inicial. Não há conteúdo funcional ou interativo da plataforma cultural interativa, pois o presente foco é a documentação do projeto executado pelo proponente Ronne Maicon Amaro dos Reis, no município de Ariquemes, Rondônia.
+
+A revisão busca verificar se as informações estão claras para avaliadores sem conhecimento de programação, se os termos técnicos foram explicados em linguagem simples e se as situações das atividades estão corretamente classificadas.
+
+## Versões da plataforma Ariquemes Digital
+
+Nenhuma versão da plataforma foi publicada até o momento. O repositório de código `ariquemes-digital/plataforma-cultural` foi criado em 30/11/2026 (commit `550ab28`) e contém apenas `README.md` e `.gitignore`.
+
+| Data | Registro | Situação |
+| --- | --- | --- |
+| 30/11/2026 | Criação do repositório de código com `README.md` institucional | <Badge color="yellow">Em andamento</Badge> |
+
+Os registros de versão serão adicionados nesta seção quando o desenvolvimento técnico produzir um _release_ (versão liberada para uso). A previsão é que o primeiro _release_ seja uma versão de teste interno, após as fases de prototipagem e desenvolvimento.
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>

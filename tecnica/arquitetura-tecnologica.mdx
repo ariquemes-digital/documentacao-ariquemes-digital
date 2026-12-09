@@ -1,0 +1,112 @@
+---
+title: "Arquitetura tecnológica"
+sidebarTitle: "Arquitetura"
+description: "Descrição das tecnologias utilizadas, da estrutura sistêmica e das decisões técnica do projeto Ariquemes Digital."
+keywords:
+  - "Next.js"
+  - "React"
+  - "TypeScript"
+  - "Supabase"
+  - "arquitetura"
+  - "hospedagem"
+icon: "server"
+---
+
+A arquitetura tecnológica é o conjunto de escolhas que definem como a plataforma será construída e onde funcionará na internet. Optou-se por um conjunto de ferramentas modernas, de uso gratuito e com amparo em comunidades técnicas amplas, o que facilita a manutenção futura sem depender de serviços pagos.
+
+## Tecnologias escolhidas
+
+A tabela a seguir apresenta cada tecnologia, sua função no projeto, o motivo da escolha e o custo envolvido.
+
+| Tecnologia | Função na plataforma | Motivo da escolha | Custo |
+| --- | --- | --- | --- |
+| Next.js | Framework principal para construção das páginas e lógica da aplicação | Permite sites rápidos, com boa organização de código e otimização para mecanismos de busca | Gratuito |
+| React | Biblioteca para criação de interfaces interativas | Padrão de mercado, amplamente documentado e adotado no mundo inteiro | Gratuito |
+| TypeScript | Superconjunto do JavaScript que adiciona tipagem de dados | Reduz erros no código e melhora a qualidade da manutenção | Gratuito |
+| Tailwind CSS | Framework para estilização visual das páginas | Agiliza a criação de layouts responsivos e consistentes | Gratuito |
+| Supabase | Banco de dados e armazenamento de arquivos na nuvem | Oferece plano gratuito com recursos suficientes para projetos de pequeno porte | Gratuito (plano gratuito) |
+| GitHub | Repositório de código-fonte e controle de versões | Permite acompanhamento das alterações e colaboração remota | Gratuito |
+| Visual Studio Code | Editor de código-fonte usado no desenvolvimento | Ferramenta gratuita e amplamente utilizada pela comunidade | Gratuito |
+
+<Info>
+  Framework é um conjunto de estruturas e funções prontas que aceleram o desenvolvimento de software. Biblioteca é uma coleção de soluções pré-existentes que o programador reutiliza no projeto.
+</Info>
+
+## Diagrama da arquitetura
+
+O diagrama abaixo representa a relação entre o visitante, o navegador de internet, os serviços da plataforma e os componentes de infraestrutura.
+
+```mermaid
+flowchart TB
+    visitante["Visitante"]
+    navegador["Navegador de internet"]
+    app["Aplicação Next.js"]
+    supabase["Supabase<br/>banco de dados e armazenamento"]
+    github["GitHub<br/>repositório de código"]
+    hospedagem["Serviço de hospedagem<br/>plano gratuito, a definir"]
+
+    visitante --> navegador
+    navegador --> hospedagem
+    hospedagem --> app
+    app --> supabase
+    app --> github
+```
+
+Versão em texto do diagrama, para leitura em PDF, impressão ou leitores de tela:
+
+| Etapa | De | Para |
+| --- | --- | --- |
+| 1 | Visitante | Navegador de internet |
+| 2 | Navegador de internet | Serviço de hospedagem (plano gratuito, a definir) |
+| 3 | Serviço de hospedagem | Aplicação Next.js |
+| 4 | Aplicação Next.js | Supabase (banco de dados e armazenamento) |
+| 5 | Aplicação Next.js | GitHub (repositório de código) |
+
+O visitante acessa a plataforma por meio de um navegador de internet. O navegador se conecta ao serviço de hospedagem, que entrega as páginas construídas com Next.js. Quando necessário, a aplicação consulta o Supabase para buscar ou armazenar dados e arquivos. O código-fonte permanece versionado no GitHub, permitindo o acompanhamento de todas as alterações feitas ao longo do projeto.
+
+## Repositórios do projeto
+
+O projeto é organizado em dois repositórios separados no GitHub, cada um com uma finalidade:
+
+| Repositório | Finalidade | Situação em 09/12/2026 |
+| --- | --- | --- |
+| `ariquemes-digital/documentacao-ariquemes-digital` | Arquivos deste portal de documentação (textos em MDX e configuração `docs.json`) | <Badge color="yellow">Em andamento</Badge> |
+| `ariquemes-digital/plataforma-cultural` | Código-fonte da plataforma cultural interativa | <Badge color="yellow">Em andamento</Badge> (criado; contém apenas `README.md` e `.gitignore`, sem código da aplicação) |
+
+<Info>
+  O repositório `plataforma-cultural` é declarado em seu próprio `README.md` como privado, destinado à organização técnica e ao controle de versões. Este portal não altera a visibilidade de nenhum repositório. Avaliadores que precisarem consultar o código poderão solicitar acesso ao proponente.
+</Info>
+
+## Segurança da informação
+
+A segurança da plataforma será tratada desde o início do desenvolvimento. As credenciais de acesso ao banco de dados Supabase serão armazenadas em variáveis de ambiente, que são configurações invisíveis ao público e nunca publicadas no repositório GitHub. Essa prática evita que dados sensíveis fiquem expostos na internet.
+
+<Warning>
+  Credenciais são combinações de login e senha que permitem acesso a serviços. Variáveis de ambiente são configurações técnicas que ficam no servidor e não aparecem no código visível ao público. Nunca serão incluídas no repositório.
+</Warning>
+
+## Limites dos planos gratuitos
+
+O uso de serviços em planos gratuitos reduz custos, mas impõe limites operacionais que serão considerados riscos gerenciáveis. O Supabase gratuito, por exemplo, possui limites de armazenamento, tráfego de dados e número de requisições por mês. A hospedagem em plano gratuito pode apresentar restrições de velocidade ou disponibilidade. O monitoramento desses limites será parte da rotina de manutenção da plataforma, e a eventual migração para planos pagos está fora do escopo deste projeto.
+
+| Serviço | Limite típico do plano gratuito | Risco |
+| --- | --- | --- |
+| Supabase | Armazenamento e tráfego limitados | Necessidade de otimização do uso de mídia |
+| Hospedagem | Restrições de recursos do servidor | Velocidade ou disponibilidade condicionadas ao provedor |
+| GitHub | O plano gratuito permite repositórios públicos e privados, com limites de uso de automações | Baixo, pois o projeto não depende de automações pagas |
+
+## Situação da arquitetura
+
+A arquitetura tecnológica foi definida no planejamento do projeto e está sujeita a ajustes conforme a evolução das ferramentas disponíveis e das necessidades da plataforma.
+
+| Etapa | Situação |
+| --- | --- |
+| Definição das tecnologias | <Badge>Planejada</Badge> |
+| Configuração do repositório GitHub | <Badge color="yellow">Em andamento</Badge> (repositório `plataforma-cultural` criado, primeiro registro em 30/11/2026; ver [Evidências](/acompanhamento/evidencias-de-execucao)) |
+| Configuração do Supabase | <Badge>Planejada</Badge> |
+| Configuração do ambiente de desenvolvimento | <Badge>Planejada</Badge> |
+| Publicação da plataforma em hospedagem | <Badge>Planejada</Badge> |
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>

@@ -1,0 +1,131 @@
+---
+title: "Como atualizar esta documentação"
+sidebarTitle: "Como atualizar"
+description: "Guia passo a passo para quem mantém o portal de documentação do projeto Ariquemes Digital."
+keywords:
+  - "atualizar"
+  - "documentação"
+  - "Mintlify"
+  - "GitHub"
+  - "manutenção"
+icon: "settings"
+---
+
+Esta página é destinada à pessoa que atualiza e mantém o portal de documentação do projeto Ariquemes Digital, seja para corrigir uma data, adicionar uma nova evidência de execução ou registrar uma mudança de situação de uma atividade. As instruções são apresentadas de forma simples, sem exigir conhecimento avançado de programação.
+
+## Onde ficam os arquivos
+
+O conteúdo deste portal reside em dois lugares principais:
+
+- **Repositório no GitHub** (`ariquemes-digital/documentacao-ariquemes-digital`): é o espaço principal onde os textos, imagens e configurações são armazenados. GitHub é um serviço de armazenamento de código que funciona como um arquivo histórico, permitindo ver e recuperar versões antigas.
+- **Editor web do Mintlify**: é a ferramenta visual que exibe as páginas no formato de documentação. Alterações feitas no editor podem ser sincronizadas com o repositório, e vice-versa.
+
+Os arquivos de conteúdo terminam com a extensão `.mdx`, que é um formato que combina texto com componentes visuais (como badges, notas e passo a passo). A navegação entre as páginas é controlada pelo arquivo `docs.json`, cuja estrutura é de responsabilidade do administrador do portal e não deve ser alterada sem planejamento.
+
+## Passo a passo para atualizar pelo editor web do Mintlify
+
+<Steps>
+  <Step title="Acesse o portal no Mintlify">
+    Faça login no Mintlify com os dados da conta vinculada ao projeto. O plano gratuito permite edições diretas no ambiente web.
+  </Step>
+  <Step title="Localize a página a ser alterada">
+    Use a navegação lateral ou a busca para encontrar o arquivo desejado (exemplo: [Cronograma](/acompanhamento/cronograma)).
+  </Step>
+  <Step title="Edite o conteúdo">
+    Clique na página e modifique o texto, as datas ou as badges de situação conforme necessário. Não altere o frontmatter (a parte entre três traços no início do arquivo) sem orientação.
+  </Step>
+  <Step title="Salve e publique">
+    Confirme a alteração. Em muitos casos, a versão gratuita sincroniza automaticamente com o repositório no GitHub.
+  </Step>
+  <Step title="Verifique no repositório">
+    Acesse o GitHub e confirme se a alteração aparece no histórico de commits, com uma descrição coerente.
+  </Step>
+</Steps>
+
+## Passo a passo para atualizar pelo GitHub
+
+<Steps>
+  <Step title="Acesse o repositório">
+    Entre em `github.com/ariquemes-digital/documentacao-ariquemes-digital` e localize o arquivo `.mdx` correspondente à página.
+  </Step>
+  <Step title="Edite diretamente no navegador">
+    Clique no arquivo, depois no ícone de lápis (Edit) e faça as alterações no campo de texto.
+  </Step>
+  <Step title="Descreva a mudança">
+    Na caixa de descrição do commit (salvamento), escreva uma frase simples como: "Atualiza situação da fase de prototipagem para Em andamento".
+  </Step>
+  <Step title="Confirme o salvamento">
+    Clique em "Commit changes" para salvar. O Mintlify, integrado ao repositório, reimportará o conteúdo na próxima sincronização.
+  </Step>
+  <Step title="Confira o resultado no portal">
+    Acesse o endereço publicado (quando houver) e verifique se a alteração está visível e correta.
+  </Step>
+</Steps>
+
+## Regras de atualização obrigatórias
+
+- **Datas reais sempre:** não antecipe datas de conclusão. Se uma fase ainda está em andamento, use a data de início real ou a data em que o portal foi atualizado.
+- **Não invente:** não adicione atividades concluídas, testes realizados, percentuais, números de usuários ou parceiros que ainda não existam no projeto.
+- **Proteção de dados:** jamais publique CPF, dados bancários, contratos privados ou credenciais de acesso a serviços.
+- **Visibilidade dos repositórios:** não altere nem afirme a visibilidade (pública ou privada) de um repositório sem confirmação do proponente.
+- **Recursos compatíveis com o plano gratuito:** não insira componentes ou funcionalidades pagas do Mintlify. Use apenas os componentes padrão, como `<Note>`, `<Steps>`, `<Badge>`, tabelas e blocos de código.
+- **Atualize a nota de rodapé:** em toda página modificada, confira se a data de "Última atualização desta página" foi ajustada.
+- **Mantenha o acompanhamento em dia:** toda mudança de situação deve ser refletida também em [Acompanhamento das etapas](/acompanhamento/acompanhamento-das-etapas).
+
+## Quando uma funcionalidade for implementada, modificada ou testada
+
+O código da plataforma fica no repositório `ariquemes-digital/plataforma-cultural`, separado deste portal. Sempre que houver mudança no código, atualize as páginas correspondentes deste portal:
+
+| O que aconteceu | Páginas a atualizar |
+| --- | --- |
+| Funcionalidade implementada ou modificada | [Desenvolvimento e prototipagem](/producao/desenvolvimento-e-prototipagem), [Requisitos](/tecnica/requisitos), [Histórico e versões](/acompanhamento/historico-e-versoes) |
+| Teste realizado | [Testes e validação](/producao/testes-e-validacao) |
+| Recurso de acessibilidade implementado | [Acessibilidade digital](/producao/acessibilidade-digital) |
+| Qualquer atividade com evidência | [Evidências de execução](/acompanhamento/evidencias-de-execucao), [Acompanhamento das etapas](/acompanhamento/acompanhamento-das-etapas), [Cronograma](/acompanhamento/cronograma) |
+
+O arquivo `AGENTS.md`, na raiz do repositório de documentação, contém as mesmas regras para ferramentas de inteligência artificial que auxiliem na manutenção.
+
+## Como consolidar a documentação em PDF sem custo
+
+A exportação automática de PDF do Mintlify não faz parte do plano gratuito e não é utilizada neste projeto. As páginas foram preparadas para consolidação por meios gratuitos:
+
+- conteúdo linear, sem blocos recolhíveis ou abas que escondam texto na impressão;
+- todo diagrama acompanhado de uma versão em texto ou tabela;
+- título, descrição e data de "Última atualização" em todas as páginas.
+
+Para gerar o PDF, abra cada página no navegador e use a opção **Imprimir > Salvar como PDF**, seguindo a ordem da navegação lateral:
+
+1. Projeto: Apresentação institucional, Objetivos, Escopo e metas, Planejamento e metodologia.
+2. Especificação técnica: Requisitos, Arquitetura, Estrutura de navegação, Identidade visual.
+3. Produção: Desenvolvimento, Pesquisa histórica e roteiros, Acessibilidade digital, Testes e validação.
+4. Acompanhamento: Cronograma, Acompanhamento das etapas, Histórico e versões, Evidências, Entregas e relatório, Como atualizar.
+
+Os arquivos individuais podem ser unidos em um único documento com qualquer ferramenta gratuita de junção de PDF.
+
+## Como alterar a badge de situação
+
+As badges classificam o estado de cada atividade e devem ser usadas de forma consistente em todo o portal. Exemplo de código utilizado nas páginas:
+
+```mdx
+<Badge color="gray">Planejada</Badge>
+<Badge color="yellow">Em andamento</Badge>
+<Badge color="green">Concluída</Badge>
+```
+
+Para mudar a situação de uma atividade, localize a badge correspondente na página e substitua a cor e o texto. Não marque algo como concluído antes de haver evidência real.
+
+## Modelo de atualização rápida
+
+Ao atualizar uma página, é útil copiar o modelo abaixo e preenchê-lo para padronizar o registro:
+
+| Informação | Valor |
+| --- | --- |
+| Data da alteração | DD/MM/AAAA |
+| Página alterada | nome-da-pagina.mdx |
+| Motivo | correção de data / nova fase iniciada / inclusão de evidência |
+| Badge alterada | Planejada / Em andamento / Concluída |
+| Revisado por | _A registrar quando ocorrer_ |
+
+<Note>
+  Última atualização desta página: 09/12/2026.
+</Note>
