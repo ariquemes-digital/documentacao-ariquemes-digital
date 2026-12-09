@@ -4,7 +4,7 @@ Repositório do portal de documentação institucional e técnica do projeto **A
 
 - Proponente: Ronne Maicon Amaro dos Reis
 - Início de referência da execução: 26/11/2026
-- Portal: [https://ariquemes-digital.mintlify.app](https://ariquemes-digital.mintlify.app)
+- Portal: [https://ariquemes-digital.mintlify.site](https://ariquemes-digital.mintlify.site)
 - Código-fonte da plataforma: repositório separado `ariquemes-digital/plataforma-cultural`
 
 ## Estrutura
